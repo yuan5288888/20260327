@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+
+body {
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.resume {
+    display: flex;
+    width: 950px;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.left {
+    flex: 6;
+    padding: 40px;
+    background-color: #f7f7f7;
+    color: #414e6e;
+}
+
+.right {
+    flex: 4;
+    padding: 40px;
+    border-left: 1px solid #ddd;
+    background-color: #d2a679; /* 豹紋底色 */
+    background-image: 
+        radial-gradient(circle at 15px 15px, #2a1b0a 0 4px, #8b5a2b 5px 10px, #2a1b0a 11px 12px, transparent 13px),
+        radial-gradient(circle at 40px 40px, #1a0f05 0 3px, #a0522d 4px 8px, #1a0f05 9px 10px, transparent 11px),
+        radial-gradient(circle at 10px 45px, #2a1b0a 0 2px, #8b5a2b 3px 6px, #2a1b0a 7px 8px, transparent 9px),
+        radial-gradient(circle at 45px 15px, #1a0f05 0 2px, #a0522d 3px 5px, #1a0f05 6px 7px, transparent 8px),
+        radial-gradient(circle at 30px 30px, #2a1b0a 0 1px, transparent 2px);
+    background-size: 60px 60px;
+    color: white; /* 白色文字 */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.right h2 {
+    border-bottom-color: white; /* 讓右側標題的底線也變白色 */
+}
+
+.right hr {
+    border-color: rgba(255, 255, 255, 0.5); /* 讓分隔線變為半透明白色 */
+}
+
+.block {
+    margin-bottom: 30px;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.left h2 {
+    border-bottom-color: #414e6e;
+}
+
+/* 專業技能 - 四排佈局 */
+.list-skill {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-item-container {
+    margin: 0;
+}
+
+.skill-item {
+    text-align: center;
+    font-size: 12px;
+}
+
+.circular-chart {
+    display: block;
+    margin: 10px auto;
+    max-width: 70px;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: #eee;
+    stroke-width: 3.8;
+}
+
+.circle {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    stroke: #ff5a5f;
+    transition: stroke-dasharray 0.6s ease;
+}
+
+/* 程式技能 - 長條圖 */
+.listprogram {
+    list-style: none;
+    padding: 0;
+}
+
+.listprogram li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.prog-label {
+    width: 100px;
+    font-weight: bold;
+}
+
+.prog-bar-container {
+    flex: 1;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.prog-bar-fill {
+    height: 100%;
+    background-color: #333;
+    width: 0;
+    transition: width 1s ease-out;
+}
+
+.btn-resume {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    background: rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
